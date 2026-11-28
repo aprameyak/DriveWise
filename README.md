@@ -2,7 +2,7 @@
 
 A mobile app that estimates the total cost of owning a car (depreciation, fuel, insurance, maintenance, taxes and fees) based on your budget, annual mileage, ownership length, and ZIP code, and ranks cars by that cost. Built with Expo and React Native.
 
-The repo also contains the app's companion website in `webapp/` (landing, support, and privacy pages), deployed at https://drivewise-admin.vercel.app.
+The repo also contains the app's companion website in `webapp/` (landing, support, and privacy pages), deployed at https://drivewiseadmin.aprameyakannan.com.
 
 ## Features
 
