@@ -82,6 +82,19 @@ const OnboardingScreen = () => {
       return;
     }
 
+    const minBudget = parseInt(formData.budgetMin);
+    const maxBudget = parseInt(formData.budgetMax);
+
+    if (Number.isNaN(minBudget) || Number.isNaN(maxBudget)) {
+      Alert.alert('Invalid Budget', 'Please enter numbers for the budget range.');
+      return;
+    }
+
+    if (minBudget > maxBudget) {
+      Alert.alert('Invalid Budget', 'The minimum budget can\'t be higher than the maximum budget.');
+      return;
+    }
+
     const userProfile: UserProfile = {
       id: Date.now().toString(),
       email: 'user@example.com',
@@ -90,8 +103,8 @@ const OnboardingScreen = () => {
       ownershipDuration: parseInt(formData.ownershipDuration),
       maintenanceTolerance: formData.maintenanceTolerance,
       budgetRange: {
-        min: parseInt(formData.budgetMin),
-        max: parseInt(formData.budgetMax),
+        min: minBudget,
+        max: maxBudget,
       },
       zipCode: formData.zipCode,
       createdAt: new Date(),
